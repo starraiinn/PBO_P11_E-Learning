@@ -1,0 +1,4 @@
+Belga,85
+Rizka,90
+Muharafi,99
+Rifky,80
